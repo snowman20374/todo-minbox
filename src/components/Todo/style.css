@@ -1,0 +1,41 @@
+.todo {
+}
+.todo__card {
+	max-width: 600px;
+	margin: 0 auto;
+	padding: 1.5rem;
+	border: 1px solid #e3e3e3;
+	border-radius: 0.5rem;
+}
+.todo__items {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+
+	max-height: 500px;
+	margin: 10px 0;
+	overflow-y: auto;
+}
+
+.todo__settings {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px 5px;
+
+	color: #888888;
+}
+.todo__filters {
+	flex: 1;
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+}
+.todo__settings button {
+	padding: 0.25rem 0.5rem;
+}
+.todo__settings button.active,
+.todo__settings button:hover {
+	outline: 1px solid #888888;
+	border-radius: 0.5rem;
+}

@@ -1,0 +1,23 @@
+form {
+	display: flex;
+	align-items: stretch;
+	gap: 1rem;
+}
+form input {
+	padding: 0.5rem 1rem;
+	border: 1px solid #e3e3e3;
+	border-radius: 0.5rem;
+}
+
+form span {
+	margin-left: 0.5rem;
+	font-weight: 600;
+	color: #8f0f0f;
+}
+
+form button {
+	flex: 1;
+	padding: 0.3rem 1rem;
+	border: 1px solid #e3e3e3;
+	border-radius: 0.5rem;
+}
